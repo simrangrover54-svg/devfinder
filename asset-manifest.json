@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/devfinder/static/css/main.4394ccd6.css",
+    "main.js": "/devfinder/static/js/main.5b37cb23.js",
+    "static/media/bg.png": "/devfinder/static/media/bg.edb2ee889dd466c630f7.png",
+    "index.html": "/devfinder/index.html",
+    "main.4394ccd6.css.map": "/devfinder/static/css/main.4394ccd6.css.map",
+    "main.5b37cb23.js.map": "/devfinder/static/js/main.5b37cb23.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4394ccd6.css",
+    "static/js/main.5b37cb23.js"
+  ]
+}
