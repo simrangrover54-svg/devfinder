@@ -1,0 +1,64 @@
+.repo-card {
+  background: rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(0, 255, 255, 0.2);
+  border-radius: 12px;
+  padding: 18px;
+  margin: 12px 0;
+  width: 420px;
+  color: #e0e0e0;
+  font-family: "Poppins", sans-serif;
+  transition: 0.2s ease;
+}
+
+.repo-card:hover {
+  border-color: cyan;
+  scale: 1.02;
+}
+
+.repo-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: cyan;
+  margin-bottom: 6px;
+}
+
+.repo-desc {
+  opacity: 0.85;
+  font-size: 0.9rem;
+  margin-bottom: 10px;
+}
+
+.repo-tags {
+  margin-bottom: 10px;
+}
+
+.language-tag {
+  display: inline-block;
+  padding: 3px 8px;
+  border-radius: 6px;
+  font-size: 0.75rem;
+  font-weight: bold;
+  color: black;
+}
+
+.repo-stats {
+  display: flex;
+  gap: 10px;
+  font-size: 0.8rem;
+  opacity: 0.85;
+  margin-bottom: 10px;
+}
+
+.repo-link {
+  display: inline-block;
+  margin-top: 5px;
+  color: cyan;
+  text-decoration: none;
+  font-size: 0.85rem;
+}
+
+.repo-link:hover {
+  text-decoration: underline;
+}
+

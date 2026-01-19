@@ -1,0 +1,24 @@
+.search-bar {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.search-bar input {
+  padding: 10px;
+  width: 250px;
+  border-radius: 6px;
+  border: none;
+  font-size: 15px;
+  outline: none;
+}
+
+.search-bar button {
+  padding: 10px 15px;
+  border-radius: 6px;
+  background: #00d0ff;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
